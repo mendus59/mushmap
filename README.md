@@ -1,7 +1,7 @@
 # MushMap
 
 <!-- site-summary:start -->
-<!-- This section is this project's card on https://mendus59.github.io and is copied there daily.
+<!-- This section is this project's card on https://patmendus.com and is copied there daily.
      Keep it true of what's on main: one plain-text summary line (max 160 characters), then 1-6 short bullets.
      See CLAUDE.md ("Site summary"). -->
 A mushroom foraging journal and weekly heat map for Washington and Oregon.
@@ -18,7 +18,7 @@ A mushroom foraging journal and weekly heat map for Washington and Oregon.
 ![Screenshot of MushMap](docs/screenshot.jpg)
 
 A mushroom foraging journal and heat map for Washington and Oregon, hosted on GitHub Pages at
-<https://mendus59.github.io/mushmap/>.
+<https://patmendus.com/mushmap/>.
 
 - **Journal.** Upload photos of a find; the time and GPS location are read from the photo's EXIF data.
   Pick a tracked species or group (searching "morels" lists every *Morchella*), or enter your own name.
@@ -61,7 +61,7 @@ A mushroom foraging journal and heat map for Washington and Oregon, hosted on Gi
 
 1. Create a Firebase project (Spark plan is fine).
 2. **Authentication → Sign-in method:** enable Google and Email/Password.
-3. **Authentication → Settings → Authorized domains:** add `mendus59.github.io`.
+3. **Authentication → Settings → Authorized domains:** add `patmendus.com`.
 4. **Firestore Database:** create a database, then paste the contents of `firestore.rules` into the Rules tab
    and publish (or run `firebase deploy --only firestore:rules` with the Firebase CLI).
 5. **Project settings → Your apps:** add a web app and paste its config object into `src/firebase-config.ts`.

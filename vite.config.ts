@@ -17,7 +17,7 @@ function serviceWorker(): Plugin {
   };
 }
 
-// Served from https://mendus59.github.io/mushmap/
+// Served from https://patmendus.com/mushmap/
 export default defineConfig({
   base: '/mushmap/',
   plugins: [serviceWorker()],
